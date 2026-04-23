@@ -1,0 +1,13 @@
+[project]
+name = "handl-mcp"
+version = "1.0.0"
+description = "Handl MCP server built with FastMCP"
+requires-python = ">=3.11"
+dependencies = [
+  "fastmcp>=2.0.0",
+  "httpx>=0.28.0",
+  "python-dotenv>=1.0.0",
+]
+
+[tool.pyright]
+venvPath = "."

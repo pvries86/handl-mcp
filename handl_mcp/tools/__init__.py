@@ -1,0 +1,32 @@
+"""Importing this package registers every tool on the shared FastMCP app."""
+
+from handl_mcp.tools import add_update  # noqa: F401
+from handl_mcp.tools import create_api_token  # noqa: F401
+from handl_mcp.tools import create_ticket  # noqa: F401
+from handl_mcp.tools import create_user  # noqa: F401
+from handl_mcp.tools import delete_api_token  # noqa: F401
+from handl_mcp.tools import delete_comment  # noqa: F401
+from handl_mcp.tools import delete_ticket  # noqa: F401
+from handl_mcp.tools import delete_ticket_attachment  # noqa: F401
+from handl_mcp.tools import delete_upload  # noqa: F401
+from handl_mcp.tools import delete_user  # noqa: F401
+from handl_mcp.tools import get_ticket  # noqa: F401
+from handl_mcp.tools import health  # noqa: F401
+from handl_mcp.tools import import_email_to_ticket  # noqa: F401
+from handl_mcp.tools import list_agents  # noqa: F401
+from handl_mcp.tools import list_api_tokens  # noqa: F401
+from handl_mcp.tools import list_requesters  # noqa: F401
+from handl_mcp.tools import list_tickets  # noqa: F401
+from handl_mcp.tools import list_updates  # noqa: F401
+from handl_mcp.tools import list_users  # noqa: F401
+from handl_mcp.tools import login  # noqa: F401
+from handl_mcp.tools import me  # noqa: F401
+from handl_mcp.tools import preview_email_import  # noqa: F401
+from handl_mcp.tools import search_tickets  # noqa: F401
+from handl_mcp.tools import set_due_date  # noqa: F401
+from handl_mcp.tools import set_priority  # noqa: F401
+from handl_mcp.tools import set_status  # noqa: F401
+from handl_mcp.tools import update_comment  # noqa: F401
+from handl_mcp.tools import update_ticket  # noqa: F401
+from handl_mcp.tools import update_user  # noqa: F401
+from handl_mcp.tools import upload_file  # noqa: F401

@@ -1,0 +1,9 @@
+services:
+  handl-mcp:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      HANDL_API_BASE_URL: https://handl.veridox.nl
+      HANDL_API_TOKEN: your_token_here
+    restart: unless-stopped
